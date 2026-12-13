@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+publish/
+dist/
+*.user
+
+# libmpv binaries are downloaded by scripts/fetch-libmpv.ps1
+src/SeasonPlayer/libmpv/
+*.dll
+*.7z
+
+# IDE
+.vs/
+.idea/
+*.suo
+
+# Logs
+*.log

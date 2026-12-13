@@ -1,0 +1,20 @@
+Season Player
+Copyright (c) 2026 Saqlain Arif
+
+This is the license notice for the Season Player installer.
+
+1. The Season Player program files are supplied as they are, without a
+   warranty of any kind. Use them at your own risk.
+
+2. The program is free to use for personal use. Do not sell it.
+
+3. Bundled parts keep their own licenses:
+   - .NET runtime and WPF: MIT License, Copyright (c) .NET Foundation.
+   - NSIS installer engine: zlib/libpng license.
+   - libmpv-2.dll is included. mpv and libmpv are GPL v2 or later,
+     Copyright (c) the mpv project. Source code:
+     https://github.com/mpv-player/mpv  Build used:
+     https://github.com/shinchiro/mpv-winbuild-cmake
+
+4. Your settings and history stay on your computer in
+   %LOCALAPPDATA%\SeasonPlayer.
